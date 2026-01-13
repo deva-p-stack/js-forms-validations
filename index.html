@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>js-form-validation</title>
+    <script type="module" crossorigin src="/js-forms-validations/assets/index-CF8BVjsM.js"></script>
+    <link rel="stylesheet" crossorigin href="/js-forms-validations/assets/index-MG9Hm1KS.css">
+  </head>
+  <body>
+    
+  <section class="flex items-center justify-center ">
+<!-- parent div -->
+<form id="form" class="flex flex-col items-center justify-between w-full max-w-6xl min-h-screen px-10 py-5 lg:flex-row md:flex-row" novalidate>
+
+
+<!-- left side div -->
+<div class="flex-col ">
+  <img src="/js-forms-validations/assets/image-B7qJtcpP.jpg" alt="profile_image" class="w-full max-w-sm">
+</div>
+<!-- right side div -->
+    <!-- layout -->
+   
+<div class="flex flex-col w-full max-w-sm bg-indigo-100 p-7 rounded-2xl ">
+  <h3 class="text-xl font-semibold text-center text-indigo-400">Enter the student details</h3>
+<div  class="flex flex-col px-3 mt-3 ">
+  <input type="text" id="name" name="name" placeholder="Enter your name"  class="w-full border-0 border-b-2 outline-none input text-[#818CF8]">
+   <p  class="invisible text-xs text-red-600 errorname ">please enter the name</p>
+   <p  class="invisible text-xs text-red-600 errorname2 ">please enter the name</p>
+</div>
+<div class="flex flex-col px-3 ">
+  <input type="number" id="age" name="age" placeholder="Age"   class="w-full input text-[#818CF8]">
+ <p  class="invisible text-xs text-red-600 errorage1 ">please enter the age </p>
+ <p class="invisible text-xs text-red-600 errorage2">only accepting age 18 to 30</p>
+</div>
+<div class="flex flex-col px-3 ">
+  <input type="text" id="blood" name="blood" placeholder="Enter your blood Group"  class="w-full input text-[#818CF8]">
+<p  class="invisible text-xs text-red-600 errorblood">please enter the Blood Group</p>
+<p class="invisible text-xs text-red-600 errorblood2">please enter validate blood group </p>
+</div>
+
+<div class="flex flex-col px-3 ">
+    <input type="tel" id="phonenumber" name="phonenumber"  placeholder="Enter your Phone Number" class="w-full input text-[#818CF8] ">
+    <p  class="invisible text-xs text-red-600 errorphone">please enter the phonenumber</p>
+    <p class="invisible text-xs text-red-600 errorphone2">please enter validate phone number </p>
+  </div>
+<div class="flex-col px-3 ">
+
+ <input type="email" id="email" name="email"  placeholder="Enter your Email Id"   class="w-full input text-[#818CF8]">
+ <p  class="invisible text-xs text-red-600 erroremail">please enter the Email id</p>
+ <p  class="invisible text-xs text-red-600 erroremail2">please enter the validate email id</p>
+</div>
+
+  
+<div>
+  <button type="submit" id="btn" class="w-full p-3 bg-indigo-500 rounded-lg hover:bg-indigo-400 hover:cursor-pointer">submit</button>
+</div>
+
+</div>
+
+<!-- end parent div -->
+</form>
+
+
+
+
+
+  </section>
+
+
+<!--  -->
+  <section class="flex items-center justify-center min-h-screen bg-teal-600 newsection" id="section2 " > 
+
+<div class="flex flex-col justify-center w-full max-w-sm p-3 bg-white rounded-lg newdiv">
+  <h3 class="font-semibold text-center text-md ">Student Profile Details</h3>
+   <h4 id="outname"> </h4>
+   <h4 id="outage"></h4>
+   <h4 id="outblood"></h4>
+   <h4  id="outphone"></h4>
+   <h4 id="outemailid"></h4>
+   
+</div>
+
+  </section>
+
+
+
+
+
+    <style>
+  .input {
+    width: 100%;
+    border: none;
+    border-bottom: 2px solid #A5B4FC;   
+    outline: none;
+    padding: 2px 0;
+    transition: border-color 0.3s;
+  }
+
+  .input:focus {
+   border-bottom: 2px solid #6366F1;
+  }
+  ::placeholder{
+    font-size: 1rem;
+     color: #818CF8;
+letter-spacing: 0.02em;
+
+  }
+</style>
+  </body>
+</html>
